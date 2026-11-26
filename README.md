@@ -15,7 +15,7 @@ Desenvolvedor Python. Transformo tarefas repetitivas em automações robustas, i
 
 ## Conhecimentos
 
-**Linguagens:** Python, SQL, TypeScript
+**Linguagens:** Python, Node, SQL, TypeScript
 
 **Backend e dados:** PostgreSQL, BigQuery, APIs REST, Scrapy, Selenium
 
